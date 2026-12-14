@@ -1,5 +1,11 @@
 # SpaceX Launch Data Collection with a REST API
 
+> **This repository has moved.** It is now stage `01-data-collection-api` of the combined project, with its full commit history:
+> **[spacex-falcon9-landing-prediction/01-data-collection-api](https://github.com/Slimjoey56/spacex-falcon9-landing-prediction/tree/main/01-data-collection-api)**
+>
+> This copy is archived and will not be updated.
+
+
 **Collecting Falcon 9 launch records from the public SpaceX API and turning nested JSON into a clean, analysis-ready table.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
